@@ -69,6 +69,10 @@ export default defineNuxtConfig({
         code: "cs",
         file: "cs.json",
       },
+      {
+        code: "pt",
+        file: "pt.json",
+      },
     ],
     vueI18n: {
       legacy: false,

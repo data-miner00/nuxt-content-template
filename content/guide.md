@@ -9,7 +9,7 @@ authors:
 tags:
   - tutorial
   - guide
-updatedAt: 2026-11-13T13:20:28.745Z
+updatedAt: 2026-12-03T15:53:07.000Z
 createdAt: 2023-11-18T11:37:49.432Z
 ---
 
@@ -390,7 +390,7 @@ Lorem [ipsum]{.text-pink-400} dolor sit amet, adispicing elit.
 
 ## Internationalization
 
-Internationalization is already baked into this template with the help of [Nuxt i18n](https://v8.i18n.nuxtjs.org/). The language switcher component is also provided that allows easy transition between the languages that is available (in this case English, French and Czech) seamlessly.
+Internationalization is already baked into this template with the help of [Nuxt i18n](https://v8.i18n.nuxtjs.org/). The language switcher component is also provided that allows easy transition between the languages that is available (in this case English, French, Czech and Portuguese) seamlessly.
 
 The url of the non-default locale will be prefixed with it's code whereas the default locale does not require prefixing.
 

@@ -4,4 +4,6 @@ extend-exclude = [
   "content/fr/**/*.md",
   "locales/cs.json",
   "content/cs/**/*.md",
+  "locales/pt.json",
+  "content/pt/**/*.md",
 ]

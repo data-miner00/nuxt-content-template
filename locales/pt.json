@@ -1,0 +1,105 @@
+{
+  "site": {
+    "name": "Template Nuxt Content",
+    "description": "Um template Nuxt3 criado especialmente para documentações e blogs."
+  },
+  "shared": {
+    "updatedAt": "Última atualização em {date}"
+  },
+  "tableOfContent": {
+    "title": "Neste artigo",
+    "scrollToTop": "voltar ao topo",
+    "label": "Sumário"
+  },
+  "homePage": {
+    "landing": {
+      "new": "novidade",
+      "title": "Template {nuxt} Content",
+      "description_html": "Boas-vindas ao template `.md` definitivo, apaixonado pelas tecnologias <strong class=\"font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-600 via-green-300 to-emerald-400\">verdes</strong>.",
+      "view_guide": "Ver o guia",
+      "clone": "Clone-me no GitHub"
+    },
+    "features": {
+      "markdown": {
+        "title": "Focado em Markdown",
+        "description": "Elabore, escreva e publique textos que importam. Depois, repita a dose."
+      },
+      "tailwind": {
+        "title": "Tailwind incluído",
+        "description": "Uma biblioteca de estilos de baixo nível, repleta de utilitários, à sua disposição sem precisar dar nome aos elementos."
+      },
+      "dark_mode": {
+        "title": "Modo escuro",
+        "description": "Enriqueça a experiência do usuário com os modos claro e escuro, conforme a preferência de cada pessoa."
+      }
+    },
+    "sitemap": {
+      "sitemap": "Mapa do site",
+      "heading": "Lista completa dos artigos deste site.",
+      "description_html": "Esta seção lista todos os arquivos Markdown da pasta <span class=\"bg-gray-100 dark:bg-gray-700 px-2 rounded py-1\">contents</span>."
+    }
+  },
+  "header": {
+    "home": "Início",
+    "guide": "Guia",
+    "demo": "Demo",
+    "blogs": "Blogs",
+    "theme-switcher": {
+      "system": "Sistema",
+      "light": "Claro",
+      "dark": "Escuro"
+    },
+    "buttons": {
+      "change_theme": "Mudar o tema",
+      "change_language": "Mudar o idioma",
+      "github_repo": "Link para o GitHub",
+      "toggle_sidebar": "Mostrar ou ocultar a barra lateral",
+      "close_sidebar": "Fechar a barra lateral"
+    },
+    "sidebar": "Barra lateral",
+    "primary_navigation": "Navegação principal"
+  },
+  "footer": {
+    "description": "O template `.md` definitivo, movido a tecnologias verdes.",
+    "sitemap": {
+      "title": "Mapa do site",
+      "homepage": "Página inicial",
+      "guide": "@:header.guide",
+      "demo": "@:header.demo",
+      "blogs": "@:header.blogs"
+    },
+    "projects": {
+      "title": "Projetos",
+      "titles": {
+        "notes": "Meu blog técnico",
+        "blog": "Meu blog pessoal",
+        "portfolio": "Meu site pessoal",
+        "sitemap_prettier": "Uma coleção de folhas de estilo para sitemaps",
+        "linker": "Um conjunto de ferramentas para gerenciar links",
+        "sway": "Implementação educacional de e-commerce",
+        "hacker_times": "Interface personalizada para o Hackernews",
+        "keylogger": "Um visualizador de teclas para Windows",
+        "image_squared": "Uma ferramenta para deixar imagens quadradas",
+        "url_shortener": "Um encurtador de URLs simples"
+      }
+    },
+    "templates": {
+      "title": "Templates",
+      "react_esbuild": "Template React Esbuild",
+      "react_rescript": "Template React Rescript",
+      "algorand_react": "Template Algorand React"
+    },
+    "technologies": {
+      "title": "Tecnologias"
+    },
+    "copyright": "Templatr © {year} por Shaun. Nenhum direito reservado."
+  },
+  "error": {
+    "title": "404 Não encontrado",
+    "description": "Este conteúdo não existe. Tente outro, por favor."
+  },
+  "errorPage": {
+    "message": "Página não encontrada",
+    "action": "Voltar ao início"
+  }
+}

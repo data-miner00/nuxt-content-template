@@ -9,7 +9,7 @@ authors:
 tags:
   - návod
   - průvodce
-updatedAt: 2026-11-13T13:20:28.745Z
+updatedAt: 2026-12-03T15:53:07.000Z
 createdAt: 2026-11-13T13:20:28.745Z
 ---
 
@@ -392,7 +392,7 @@ Lorem [ipsum]{.text-pink-400} dolor sit amet, adispicing elit.
 
 ## Internacionalizace
 
-Internacionalizace je do této šablony zabudována díky [Nuxt i18n](https://v8.i18n.nuxtjs.org/). Součástí je i komponenta pro přepínání jazyků, která umožňuje snadno a plynule přecházet mezi dostupnými jazyky (v tomto případě angličtinou, francouzštinou a češtinou).
+Internacionalizace je do této šablony zabudována díky [Nuxt i18n](https://v8.i18n.nuxtjs.org/). Součástí je i komponenta pro přepínání jazyků, která umožňuje snadno a plynule přecházet mezi dostupnými jazyky (v tomto případě angličtinou, francouzštinou, češtinou a portugalštinou).
 
 URL nevýchozího jazyka bude mít předponu s jeho kódem, kdežto výchozí jazyk žádnou předponu nepotřebuje.
 
