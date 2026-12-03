@@ -92,6 +92,21 @@ function closePopup() {
         </span>
         <span class="block">Čeština</span>
       </NuxtLink>
+      <NuxtLink
+        :to="switchLocalePath('pt')"
+        @click="closePopup"
+        class="language"
+        title="Mudar para português"
+      >
+        <span class="block">
+          <NuxtImg
+            src="/images/flag-brazil.svg"
+            alt="The flag of Brazil"
+            class="h-6"
+          />
+        </span>
+        <span class="block">Português</span>
+      </NuxtLink>
     </div>
   </div>
 </template>
