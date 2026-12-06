@@ -9,7 +9,7 @@ authors:
 tags:
   - didacticiel
   - guide
-updatedAt: 2026-11-13T13:20:28.745Z
+updatedAt: 2026-12-03T15:53:07.000Z
 createdAt: 2023-11-18T11:37:49.432Z
 ---
 
@@ -392,7 +392,7 @@ Lorem [ipsum]{.text-pink-400} dolor sit amet, adispicing elit.
 
 ## Internationalisation
 
-L'internationalisation est déjà intégrée à ce modèle à l'aide de [Nuxt i18n](https://v8.i18n.nuxtjs.org/). Le composant de changement de langue est également fourni pour permettre une transition facile entre les langues disponibles (dans ce cas, l'anglais, le français et le tchèque) de manière transparente.
+L'internationalisation est déjà intégrée à ce modèle à l'aide de [Nuxt i18n](https://v8.i18n.nuxtjs.org/). Le composant de changement de langue est également fourni pour permettre une transition facile entre les langues disponibles (dans ce cas, l'anglais, le français, le tchèque et le portugais) de manière transparente.
 
 L'URL de la locale non par défaut sera préfixée avec son code alors que la locale par défaut ne nécessite pas de préfixe.
 
